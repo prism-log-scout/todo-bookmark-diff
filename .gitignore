@@ -1,0 +1,5 @@
+# prism-log-scout/todo-bookmark-diff
+coverage/
+*.bak
+lazy-lock.json
+.DS_Store
