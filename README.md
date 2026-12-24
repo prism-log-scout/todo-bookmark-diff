@@ -1,0 +1,1 @@
+Scans a directory glob for Neovim bookmark sync entries and TODO markers, printing a unified diff preview when invoked with the -n dry-run flag.
